@@ -1,0 +1,71 @@
+version: 1
+
+limits:
+  max_file_bytes: 104857600
+  max_rows: 15000000
+  max_cols: 64
+  parse_timeout_seconds: 30
+
+quality_gates:
+  max_quarantine_rate: 0.05
+  max_missing_day_rate: 0.50
+
+column_aliases:
+  date:
+    - date
+    - obs_date
+    - trading_date
+    - day
+  store_id:
+    - store_id
+    - store
+    - store_code
+  sku_id:
+    - sku_id
+    - sku
+    - item_id
+    - product_id
+  units_sold:
+    - units_sold
+    - sales
+    - qty_sold
+    - sales_qty
+    - sold_units
+  on_hand:
+    - on_hand
+    - stock
+    - inventory
+    - stock_qty
+    - on_hand_qty
+    - on_hand_eod
+  on_promo:
+    - on_promo
+    - promo
+    - is_promo
+    - promotion
+  store_format:
+    - store_format
+    - format
+  region:
+    - region
+  timezone:
+    - timezone
+  store_name:
+    - store_name
+  sku_name:
+    - sku_name
+  category:
+    - category
+    - dept
+  unit_price:
+    - unit_price
+    - price
+    - mrp
+    - unit_price_inr
+  unit_margin:
+    - unit_margin
+    - margin
+    - unit_margin_inr
+  unit_cost:
+    - unit_cost
+    - unit_cost_inr

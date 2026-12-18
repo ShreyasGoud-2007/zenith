@@ -1,0 +1,196 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Write unit tests for the alias additions": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217411
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529224079
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529856522
+      }
+    ],
+    "2.1 Write unit tests for skip behavior": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217493
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529226952
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529859925
+      }
+    ],
+    "3. Checkpoint — Ensure all unit tests pass": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217568
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529984288
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530362896
+      }
+    ],
+    "4.1 Write unit test for `on_hand_eod` stock detection": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217609
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529883961
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529968243
+      }
+    ],
+    "5. Checkpoint — Run the full server test suite": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217654
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530365683
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530509679
+      }
+    ],
+    "6. Run `make profile` on `data/raw/` and verify output": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217693
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530520983
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530589730
+      }
+    ],
+    "7. Run `make seed-real` on the 2-store CSV sample and verify output": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217738
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530592851
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797531398726
+      }
+    ],
+    "8. Verify `profile.py` correctly profiles `data/parquet/daily_sales_inventory.parquet`": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217785
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797530596236
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797531401925
+      }
+    ],
+    "9. Update `docs/DATA_CONTRACT.md` to VERIFIED status": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217858
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797531405503
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797531468759
+      }
+    ],
+    "10. Final checkpoint — Run full test suite and confirm no regressions": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529217902
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797531471923
+      },
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797531533894
+      }
+    ],
+    "1. Fix missing column aliases in `server/config/schema_map.yaml`": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529856593
+      }
+    ],
+    "2. Harden `server/cli/seed_real.py` to skip non-observation files": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529859979
+      }
+    ],
+    "4. Add `on_hand_eod` to stock-column detection in `server/cli/profile.py`": [
+      {
+        "executionId": "191f12d6-c08c-4991-8946-5cb6281ed522",
+        "chatSessionId": "sess_073c6ad3-f337-466b-8ce7-e5215ae5abee",
+        "timestamp": 1797529968305
+      }
+    ]
+  }
+}

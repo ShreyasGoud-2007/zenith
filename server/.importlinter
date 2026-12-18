@@ -1,0 +1,31 @@
+[importlinter]
+root_packages =
+    app
+    engine
+
+[importlinter:contract:backend-layers]
+name = Backend layering (routers -> services -> repositories -> domain)
+type = layers
+layers =
+    routers
+    services
+    repositories
+    domain
+containers =
+    app
+
+[importlinter:contract:routers-no-repositories]
+name = Routers never touch repositories directly
+type = forbidden
+source_modules =
+    app.routers
+forbidden_modules =
+    app.repositories
+
+[importlinter:contract:engine-isolated]
+name = Engine imports nothing from app
+type = forbidden
+source_modules =
+    engine
+forbidden_modules =
+    app

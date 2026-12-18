@@ -1,0 +1,63 @@
+[project]
+name = "phantom-radar-server"
+version = "0.1.0"
+description = "Phantom Radar backend API and pure detection engine"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.14.0",
+    "argon2-cffi>=23.1.0",
+    "duckdb>=1.1.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "numpy>=2.1.0",
+    "pandas>=2.2.0",
+    "pyarrow>=18.0.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "sqlalchemy>=2.0.36",
+    "uvicorn>=0.34.0",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.122.0",
+    "import-linter>=2.1",
+    "mypy>=1.14.0",
+    "pip-audit>=2.7.3",
+    "pytest>=8.3.4",
+    "pyyaml>=6.0.2",
+    "ruff>=0.8.4",
+    "types-pyyaml>=6.0.12.20240917",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["app", "cli", "engine", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "S", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "."
+packages = ["app", "cli", "engine"]
+warn_unused_configs = true
+warn_unreachable = true
+disallow_any_generics = true
+
+[[tool.mypy.overrides]]
+module = ["pyarrow", "pyarrow.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

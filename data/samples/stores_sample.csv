@@ -1,0 +1,4 @@
+store_id,name,store_format,region,timezone,source
+S001,Synthetic Urban S001,Urban,South,Asia/Kolkata,synthetic
+S002,Synthetic Express S002,Express,West,Asia/Kolkata,synthetic
+S003,Synthetic Hypermarket S003,Hypermarket,North,Asia/Kolkata,synthetic

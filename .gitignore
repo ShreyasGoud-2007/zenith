@@ -1,0 +1,37 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Raw data & databases (never commit)
+data/raw/*
+!data/raw/.gitkeep
+data/raw_store/*
+data/parquet/*
+!data/parquet/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Node / Next.js / Playwright
+node_modules/
+web/.next/
+web/out/
+web/coverage/
+web/playwright-report/
+web/test-results/
+
+# Temporary reports
+reports/*.tmp
