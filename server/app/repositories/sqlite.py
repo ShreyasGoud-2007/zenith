@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import UTC, date, datetime
+from typing import Any
 
 from sqlalchemy import Engine, create_engine, select, update
 from sqlalchemy.orm import Session, sessionmaker
@@ -927,3 +928,139 @@ class SQLAlchemySystemMetadataRepository:
                 )
                 for r in db.scalars(stmt).all()
             ]
+
+
+class SQLAlchemyAlertsRepository:
+    """Repository for detection_runs and alerts tables."""
+
+    def __init__(self, session_factory: sessionmaker[Session]) -> None:
+        self._session_factory = session_factory
+
+    def create_detection_run(self, metadata: dict[str, Any]) -> int:
+        """Insert a detection run record and return its id."""
+        from app.repositories.orm import DetectionRunORM
+
+        now = datetime.now(UTC)
+        with self._session_factory() as db:
+            row = DetectionRunORM(
+                name=metadata["name"],
+                n_min_run=metadata.get("n_min_run"),
+                window=metadata.get("window"),
+                primary_score=metadata.get("primary_score"),
+                baseline_score=metadata.get("baseline_score"),
+                episode_recall=metadata.get("episode_recall"),
+                row_recall=metadata.get("row_recall"),
+                stores_monitored=metadata.get("stores_monitored"),
+                flagged_count=metadata.get("flagged_count"),
+                created_at=now,
+            )
+            db.add(row)
+            db.commit()
+            db.refresh(row)
+            return int(row.id)
+
+    def create_alerts_batch(self, run_id: int, alerts: list[dict[str, Any]]) -> int:
+        """Insert a list of alert dicts atomically. Returns count inserted."""
+        from app.repositories.orm import AlertORM
+
+        now = datetime.now(UTC)
+        with self._session_factory() as db:
+            rows = [
+                AlertORM(
+                    run_id=run_id,
+                    date=a["date"],
+                    store_id=a["store_id"],
+                    sku_id=a["sku_id"],
+                    on_hand=a.get("on_hand"),
+                    units_sold=a.get("units_sold"),
+                    risk_score=float(a["risk_score"]),
+                    is_phantom=a.get("is_phantom"),
+                    reason=a.get("reason"),
+                    status=a.get("status", "open"),
+                    updated_at=now,
+                )
+                for a in alerts
+            ]
+            db.add_all(rows)
+            db.commit()
+            return len(rows)
+
+    def get_detection_runs(self) -> list[Any]:
+        """Return all detection runs ordered by created_at descending."""
+        from app.repositories.orm import DetectionRunORM
+
+        with self._session_factory() as db:
+            stmt = select(DetectionRunORM).order_by(DetectionRunORM.created_at.desc())
+            return list(db.scalars(stmt).all())
+
+    def get_latest_run(self) -> Any | None:
+        """Return the most recent detection run, or None."""
+        from app.repositories.orm import DetectionRunORM
+
+        with self._session_factory() as db:
+            stmt = select(DetectionRunORM).order_by(DetectionRunORM.created_at.desc()).limit(1)
+            return db.scalars(stmt).first()
+
+    def get_run_by_id(self, run_id: int) -> Any | None:
+        """Return a detection run by id, or None."""
+        from app.repositories.orm import DetectionRunORM
+
+        with self._session_factory() as db:
+            return db.get(DetectionRunORM, run_id)
+
+    def get_alerts(
+        self,
+        *,
+        run_id: int | None = None,
+        store_id: str | None = None,
+        sku_id: str | None = None,
+        status: str | None = None,
+        min_risk: float | None = None,
+        limit: int = 20,
+        offset: int = 0,
+    ) -> tuple[list[Any], int]:
+        """Return (page_rows, total_count) for alerts matching the given filters."""
+        from sqlalchemy import func
+
+        from app.repositories.orm import AlertORM
+
+        with self._session_factory() as db:
+            stmt = select(AlertORM)
+            if run_id is not None:
+                stmt = stmt.where(AlertORM.run_id == run_id)
+            if store_id is not None:
+                stmt = stmt.where(AlertORM.store_id == store_id)
+            if sku_id is not None:
+                stmt = stmt.where(AlertORM.sku_id == sku_id)
+            if status is not None:
+                stmt = stmt.where(AlertORM.status == status)
+            if min_risk is not None:
+                stmt = stmt.where(AlertORM.risk_score >= min_risk)
+
+            count_stmt = select(func.count()).select_from(stmt.subquery())
+            total: int = db.scalar(count_stmt) or 0
+
+            page_stmt = stmt.order_by(AlertORM.risk_score.desc()).offset(offset).limit(limit)
+            rows = list(db.scalars(page_stmt).all())
+            return rows, total
+
+    def get_alert_by_id(self, alert_id: int) -> Any | None:
+        """Return an alert by id, or None."""
+        from app.repositories.orm import AlertORM
+
+        with self._session_factory() as db:
+            return db.get(AlertORM, alert_id)
+
+    def update_alert_status(self, alert_id: int, status: str) -> Any | None:
+        """Update alert status and updated_at. Returns the updated row or None."""
+        from app.repositories.orm import AlertORM
+
+        with self._session_factory() as db:
+            row = db.get(AlertORM, alert_id)
+            if row is None:
+                return None
+            row.status = status
+            row.updated_at = datetime.now(UTC)
+            db.commit()
+            db.refresh(row)
+            return row

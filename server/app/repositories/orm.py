@@ -13,6 +13,7 @@ from sqlalchemy import (
     DateTime,
     Float,
     ForeignKey,
+    ForeignKeyConstraint,
     Index,
     Integer,
     String,
@@ -551,3 +552,51 @@ class SessionORM(Base):
     metadata_json: Mapped[dict[str, Any]] = mapped_column(JSON, nullable=False, default=dict)
     source: Mapped[str] = mapped_column(String(16), nullable=False, default="synthetic")
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+
+
+class DetectionRunORM(Base):
+    """Detection engine run metadata and performance scores."""
+
+    __tablename__ = "detection_runs"
+    __table_args__ = (UniqueConstraint("name", name="uq_detection_runs_name"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    name: Mapped[str] = mapped_column(String(200), nullable=False)
+    n_min_run: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    window: Mapped[str | None] = mapped_column(String(32), nullable=True)
+    primary_score: Mapped[float | None] = mapped_column(Float, nullable=True)
+    baseline_score: Mapped[float | None] = mapped_column(Float, nullable=True)
+    episode_recall: Mapped[float | None] = mapped_column(Float, nullable=True)
+    row_recall: Mapped[float | None] = mapped_column(Float, nullable=True)
+    stores_monitored: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    flagged_count: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+
+
+class AlertORM(Base):
+    """Individual phantom stock-out alert within a detection run."""
+
+    __tablename__ = "alerts"
+    __table_args__ = (
+        CheckConstraint(
+            "status IN ('open', 'resolved', 'false_positive')",
+            name="ck_alerts_status",
+        ),
+        ForeignKeyConstraint(["run_id"], ["detection_runs.id"], ondelete="CASCADE"),
+        Index("ix_alerts_run_risk", "run_id", "risk_score"),
+        Index("ix_alerts_store_sku", "store_id", "sku_id"),
+        Index("ix_alerts_status", "status"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    run_id: Mapped[int] = mapped_column(Integer, nullable=False)
+    date: Mapped[str] = mapped_column(String(16), nullable=False)
+    store_id: Mapped[str] = mapped_column(String(64), nullable=False)
+    sku_id: Mapped[str] = mapped_column(String(64), nullable=False)
+    on_hand: Mapped[float | None] = mapped_column(Float, nullable=True)
+    units_sold: Mapped[float | None] = mapped_column(Float, nullable=True)
+    risk_score: Mapped[float] = mapped_column(Float, nullable=False)
+    is_phantom: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    reason: Mapped[str | None] = mapped_column(Text, nullable=True)
+    status: Mapped[str] = mapped_column(String(16), nullable=False, default="open")
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
