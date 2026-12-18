@@ -1,0 +1,1261 @@
+{
+  "summary": {
+    "store_count": 25,
+    "total_candidates": 67905,
+    "run_timestamp": "2026-12-18T10:11:20.155500+00:00",
+    "data_source": "daily_sales_inventory.parquet",
+    "window": "test"
+  },
+  "alerts": [
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-06EU",
+      "sku_id": "SKU-0FRU7T",
+      "confidence": 1.0,
+      "score": 13.7407,
+      "run_len": 7,
+      "on_hand": 25.0,
+      "rate": 1.96
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-06EU",
+      "sku_id": "SKU-0GPXAP",
+      "confidence": 1.0,
+      "score": 27.0,
+      "run_len": 84,
+      "on_hand": 6.0,
+      "rate": 0.32
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-06EU",
+      "sku_id": "SKU-1IEKES",
+      "confidence": 1.0,
+      "score": 10.4286,
+      "run_len": 4,
+      "on_hand": 21.0,
+      "rate": 2.61
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-06EU",
+      "sku_id": "SKU-22G5FZ",
+      "confidence": 1.0,
+      "score": 10.7143,
+      "run_len": 4,
+      "on_hand": 30.0,
+      "rate": 2.68
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-06EU",
+      "sku_id": "SKU-5F2O2L",
+      "confidence": 1.0,
+      "score": 27.9583,
+      "run_len": 11,
+      "on_hand": 24.0,
+      "rate": 2.54
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0UF9",
+      "sku_id": "SKU-10U38N",
+      "confidence": 1.0,
+      "score": 15.0,
+      "run_len": 10,
+      "on_hand": 30.0,
+      "rate": 1.5
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0UF9",
+      "sku_id": "SKU-1IEKES",
+      "confidence": 1.0,
+      "score": 17.2857,
+      "run_len": 22,
+      "on_hand": 13.0,
+      "rate": 0.79
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0UF9",
+      "sku_id": "SKU-CLZR54",
+      "confidence": 1.0,
+      "score": 11.7857,
+      "run_len": 30,
+      "on_hand": 6.0,
+      "rate": 0.39
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0UF9",
+      "sku_id": "SKU-CQPWT5",
+      "confidence": 1.0,
+      "score": 15.6071,
+      "run_len": 23,
+      "on_hand": 12.0,
+      "rate": 0.68
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0UF9",
+      "sku_id": "SKU-F6U5ZE",
+      "confidence": 1.0,
+      "score": 64.6429,
+      "run_len": 10,
+      "on_hand": 85.0,
+      "rate": 6.46
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0XRP",
+      "sku_id": "SKU-0L3ZMD",
+      "confidence": 1.0,
+      "score": 14.8571,
+      "run_len": 13,
+      "on_hand": 12.0,
+      "rate": 1.14
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0XRP",
+      "sku_id": "SKU-2WPPJ9",
+      "confidence": 1.0,
+      "score": 10.0,
+      "run_len": 5,
+      "on_hand": 24.0,
+      "rate": 2.0
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0XRP",
+      "sku_id": "SKU-NUP6YE",
+      "confidence": 1.0,
+      "score": 19.6154,
+      "run_len": 30,
+      "on_hand": 12.0,
+      "rate": 0.65
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0XRP",
+      "sku_id": "SKU-QYPB9I",
+      "confidence": 1.0,
+      "score": 15.0,
+      "run_len": 15,
+      "on_hand": 6.0,
+      "rate": 1.0
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-0XRP",
+      "sku_id": "SKU-T6ODMT",
+      "confidence": 1.0,
+      "score": 14.9259,
+      "run_len": 13,
+      "on_hand": 13.0,
+      "rate": 1.15
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-1DFN",
+      "sku_id": "SKU-A3S1BC",
+      "confidence": 1.0,
+      "score": 10.5417,
+      "run_len": 11,
+      "on_hand": 15.0,
+      "rate": 0.96
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-1DFN",
+      "sku_id": "SKU-IIJGFY",
+      "confidence": 1.0,
+      "score": 18.36,
+      "run_len": 27,
+      "on_hand": 6.0,
+      "rate": 0.68
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-1DFN",
+      "sku_id": "SKU-JFJQ93",
+      "confidence": 1.0,
+      "score": 16.3077,
+      "run_len": 4,
+      "on_hand": 36.0,
+      "rate": 4.08
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-1DFN",
+      "sku_id": "SKU-LDC35T",
+      "confidence": 1.0,
+      "score": 12.0,
+      "run_len": 7,
+      "on_hand": 33.0,
+      "rate": 1.71
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-1DFN",
+      "sku_id": "SKU-NUP6YE",
+      "confidence": 1.0,
+      "score": 18.3214,
+      "run_len": 57,
+      "on_hand": 15.0,
+      "rate": 0.32
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-32ZZ",
+      "sku_id": "SKU-0EFJI4",
+      "confidence": 1.0,
+      "score": 35.0,
+      "run_len": 14,
+      "on_hand": 16.0,
+      "rate": 2.5
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-32ZZ",
+      "sku_id": "SKU-0FRU7T",
+      "confidence": 1.0,
+      "score": 144.32,
+      "run_len": 88,
+      "on_hand": 24.0,
+      "rate": 1.64
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-32ZZ",
+      "sku_id": "SKU-0W72CO",
+      "confidence": 1.0,
+      "score": 27.2222,
+      "run_len": 15,
+      "on_hand": 14.0,
+      "rate": 1.81
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-32ZZ",
+      "sku_id": "SKU-4KKCKR",
+      "confidence": 1.0,
+      "score": 17.3214,
+      "run_len": 5,
+      "on_hand": 48.0,
+      "rate": 3.46
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-32ZZ",
+      "sku_id": "SKU-GURQS9",
+      "confidence": 1.0,
+      "score": 182.3571,
+      "run_len": 74,
+      "on_hand": 18.0,
+      "rate": 2.46
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-5J19",
+      "sku_id": "SKU-0EFJI4",
+      "confidence": 1.0,
+      "score": 111.5714,
+      "run_len": 22,
+      "on_hand": 23.0,
+      "rate": 5.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-5J19",
+      "sku_id": "SKU-0KNNLT",
+      "confidence": 1.0,
+      "score": 12.76,
+      "run_len": 11,
+      "on_hand": 15.0,
+      "rate": 1.16
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-5J19",
+      "sku_id": "SKU-40YA8K",
+      "confidence": 1.0,
+      "score": 22.5,
+      "run_len": 6,
+      "on_hand": 30.0,
+      "rate": 3.75
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-5J19",
+      "sku_id": "SKU-6XQMXZ",
+      "confidence": 1.0,
+      "score": 10.3846,
+      "run_len": 18,
+      "on_hand": 13.0,
+      "rate": 0.58
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-5J19",
+      "sku_id": "SKU-8LRHRP",
+      "confidence": 1.0,
+      "score": 18.6429,
+      "run_len": 9,
+      "on_hand": 18.0,
+      "rate": 2.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-7TC6",
+      "sku_id": "SKU-047AZA",
+      "confidence": 1.0,
+      "score": 163.4286,
+      "run_len": 52,
+      "on_hand": 18.0,
+      "rate": 3.14
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-7TC6",
+      "sku_id": "SKU-5G8XGK",
+      "confidence": 1.0,
+      "score": 12.1429,
+      "run_len": 10,
+      "on_hand": 54.0,
+      "rate": 1.21
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-7TC6",
+      "sku_id": "SKU-EC5MO6",
+      "confidence": 1.0,
+      "score": 91.4286,
+      "run_len": 64,
+      "on_hand": 51.0,
+      "rate": 1.43
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-7TC6",
+      "sku_id": "SKU-HL2SS6",
+      "confidence": 1.0,
+      "score": 179.1429,
+      "run_len": 38,
+      "on_hand": 48.0,
+      "rate": 4.71
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-7TC6",
+      "sku_id": "SKU-IS0DV4",
+      "confidence": 1.0,
+      "score": 48.0,
+      "run_len": 16,
+      "on_hand": 24.0,
+      "rate": 3.0
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-A0J9",
+      "sku_id": "SKU-07O8O8",
+      "confidence": 1.0,
+      "score": 377.7778,
+      "run_len": 50,
+      "on_hand": 78.0,
+      "rate": 7.56
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-A0J9",
+      "sku_id": "SKU-1B0XJO",
+      "confidence": 1.0,
+      "score": 590.8571,
+      "run_len": 16,
+      "on_hand": 342.0,
+      "rate": 36.93
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-A0J9",
+      "sku_id": "SKU-1HZ4WW",
+      "confidence": 1.0,
+      "score": 11.3846,
+      "run_len": 8,
+      "on_hand": 17.0,
+      "rate": 1.42
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-A0J9",
+      "sku_id": "SKU-4IF565",
+      "confidence": 1.0,
+      "score": 12.4074,
+      "run_len": 67,
+      "on_hand": 7.0,
+      "rate": 0.19
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-A0J9",
+      "sku_id": "SKU-6P6YDW",
+      "confidence": 1.0,
+      "score": 14.0,
+      "run_len": 56,
+      "on_hand": 4.0,
+      "rate": 0.25
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-BFPW",
+      "sku_id": "SKU-0L3ZMD",
+      "confidence": 1.0,
+      "score": 16.6154,
+      "run_len": 12,
+      "on_hand": 24.0,
+      "rate": 1.38
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-BFPW",
+      "sku_id": "SKU-2SMXKT",
+      "confidence": 1.0,
+      "score": 19.5,
+      "run_len": 21,
+      "on_hand": 12.0,
+      "rate": 0.93
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-BFPW",
+      "sku_id": "SKU-6L1Y3Y",
+      "confidence": 1.0,
+      "score": 30.3929,
+      "run_len": 23,
+      "on_hand": 10.0,
+      "rate": 1.32
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-BFPW",
+      "sku_id": "SKU-9X30DF",
+      "confidence": 1.0,
+      "score": 11.8519,
+      "run_len": 16,
+      "on_hand": 9.0,
+      "rate": 0.74
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-BFPW",
+      "sku_id": "SKU-AU00YZ",
+      "confidence": 1.0,
+      "score": 22.2857,
+      "run_len": 24,
+      "on_hand": 14.0,
+      "rate": 0.93
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-C6U5",
+      "sku_id": "SKU-0WSATW",
+      "confidence": 1.0,
+      "score": 22.5926,
+      "run_len": 61,
+      "on_hand": 7.0,
+      "rate": 0.37
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-C6U5",
+      "sku_id": "SKU-4EC3BC",
+      "confidence": 1.0,
+      "score": 12.1786,
+      "run_len": 11,
+      "on_hand": 12.0,
+      "rate": 1.11
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-C6U5",
+      "sku_id": "SKU-8LRHRP",
+      "confidence": 1.0,
+      "score": 13.2857,
+      "run_len": 6,
+      "on_hand": 18.0,
+      "rate": 2.21
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-C6U5",
+      "sku_id": "SKU-A4T02K",
+      "confidence": 1.0,
+      "score": 345.0,
+      "run_len": 92,
+      "on_hand": 32.0,
+      "rate": 3.75
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-C6U5",
+      "sku_id": "SKU-B1Y99M",
+      "confidence": 1.0,
+      "score": 10.6071,
+      "run_len": 27,
+      "on_hand": 8.0,
+      "rate": 0.39
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-D7PR",
+      "sku_id": "SKU-095EJX",
+      "confidence": 1.0,
+      "score": 123.4286,
+      "run_len": 24,
+      "on_hand": 49.0,
+      "rate": 5.14
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-D7PR",
+      "sku_id": "SKU-1WW76N",
+      "confidence": 1.0,
+      "score": 12.75,
+      "run_len": 7,
+      "on_hand": 27.0,
+      "rate": 1.82
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-D7PR",
+      "sku_id": "SKU-7WRWD1",
+      "confidence": 1.0,
+      "score": 13.2857,
+      "run_len": 31,
+      "on_hand": 45.0,
+      "rate": 0.43
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-D7PR",
+      "sku_id": "SKU-8PN6XR",
+      "confidence": 1.0,
+      "score": 32.8696,
+      "run_len": 14,
+      "on_hand": 42.0,
+      "rate": 2.35
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-D7PR",
+      "sku_id": "SKU-8X7NOG",
+      "confidence": 1.0,
+      "score": 21.7391,
+      "run_len": 10,
+      "on_hand": 24.0,
+      "rate": 2.17
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-ENID",
+      "sku_id": "SKU-58N8YC",
+      "confidence": 1.0,
+      "score": 27.4286,
+      "run_len": 16,
+      "on_hand": 14.0,
+      "rate": 1.71
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-ENID",
+      "sku_id": "SKU-AAJXL5",
+      "confidence": 1.0,
+      "score": 12.5714,
+      "run_len": 11,
+      "on_hand": 12.0,
+      "rate": 1.14
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-ENID",
+      "sku_id": "SKU-LZUWT0",
+      "confidence": 1.0,
+      "score": 32.64,
+      "run_len": 34,
+      "on_hand": 9.0,
+      "rate": 0.96
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-ENID",
+      "sku_id": "SKU-R9ZH1J",
+      "confidence": 1.0,
+      "score": 12.1429,
+      "run_len": 20,
+      "on_hand": 4.0,
+      "rate": 0.61
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-ENID",
+      "sku_id": "SKU-TANZHJ",
+      "confidence": 1.0,
+      "score": 115.0,
+      "run_len": 28,
+      "on_hand": 48.0,
+      "rate": 4.11
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-FYR2",
+      "sku_id": "SKU-0GPXAP",
+      "confidence": 1.0,
+      "score": 10.2857,
+      "run_len": 18,
+      "on_hand": 8.0,
+      "rate": 0.57
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-FYR2",
+      "sku_id": "SKU-3YCL49",
+      "confidence": 1.0,
+      "score": 12.1786,
+      "run_len": 31,
+      "on_hand": 5.0,
+      "rate": 0.39
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-FYR2",
+      "sku_id": "SKU-6VWQ78",
+      "confidence": 1.0,
+      "score": 189.4286,
+      "run_len": 39,
+      "on_hand": 48.0,
+      "rate": 4.86
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-FYR2",
+      "sku_id": "SKU-CD38C6",
+      "confidence": 1.0,
+      "score": 12.2143,
+      "run_len": 19,
+      "on_hand": 18.0,
+      "rate": 0.64
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-FYR2",
+      "sku_id": "SKU-CVM240",
+      "confidence": 1.0,
+      "score": 12.48,
+      "run_len": 8,
+      "on_hand": 15.0,
+      "rate": 1.56
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-GT91",
+      "sku_id": "SKU-3Q8Y9X",
+      "confidence": 1.0,
+      "score": 53.1429,
+      "run_len": 8,
+      "on_hand": 70.0,
+      "rate": 6.64
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-GT91",
+      "sku_id": "SKU-43U424",
+      "confidence": 1.0,
+      "score": 75.7143,
+      "run_len": 40,
+      "on_hand": 18.0,
+      "rate": 1.89
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-GT91",
+      "sku_id": "SKU-81NV5A",
+      "confidence": 1.0,
+      "score": 10.7143,
+      "run_len": 10,
+      "on_hand": 15.0,
+      "rate": 1.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-GT91",
+      "sku_id": "SKU-892FGV",
+      "confidence": 1.0,
+      "score": 10.4,
+      "run_len": 26,
+      "on_hand": 12.0,
+      "rate": 0.4
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-GT91",
+      "sku_id": "SKU-ASWPS8",
+      "confidence": 1.0,
+      "score": 43.6071,
+      "run_len": 37,
+      "on_hand": 13.0,
+      "rate": 1.18
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H5GD",
+      "sku_id": "SKU-7WRWD1",
+      "confidence": 1.0,
+      "score": 12.4286,
+      "run_len": 12,
+      "on_hand": 17.0,
+      "rate": 1.04
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H5GD",
+      "sku_id": "SKU-FOR9OA",
+      "confidence": 1.0,
+      "score": 55.7857,
+      "run_len": 11,
+      "on_hand": 51.0,
+      "rate": 5.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H5GD",
+      "sku_id": "SKU-G2F3D5",
+      "confidence": 1.0,
+      "score": 20.0,
+      "run_len": 20,
+      "on_hand": 8.0,
+      "rate": 1.0
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H5GD",
+      "sku_id": "SKU-GT9SUD",
+      "confidence": 1.0,
+      "score": 22.2857,
+      "run_len": 24,
+      "on_hand": 5.0,
+      "rate": 0.93
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H5GD",
+      "sku_id": "SKU-MAGC8M",
+      "confidence": 1.0,
+      "score": 21.5357,
+      "run_len": 67,
+      "on_hand": 7.0,
+      "rate": 0.32
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H7AO",
+      "sku_id": "SKU-PNXV3O",
+      "confidence": 1.0,
+      "score": 11.4286,
+      "run_len": 8,
+      "on_hand": 34.0,
+      "rate": 1.43
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H7AO",
+      "sku_id": "SKU-QYPB9I",
+      "confidence": 1.0,
+      "score": 12.8571,
+      "run_len": 20,
+      "on_hand": 7.0,
+      "rate": 0.64
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H7AO",
+      "sku_id": "SKU-T8KO4Y",
+      "confidence": 1.0,
+      "score": 28.0,
+      "run_len": 7,
+      "on_hand": 52.0,
+      "rate": 4.0
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H7AO",
+      "sku_id": "SKU-TCWBR0",
+      "confidence": 1.0,
+      "score": 13.9259,
+      "run_len": 4,
+      "on_hand": 35.0,
+      "rate": 3.48
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-H7AO",
+      "sku_id": "SKU-VCI39N",
+      "confidence": 1.0,
+      "score": 13.25,
+      "run_len": 7,
+      "on_hand": 13.0,
+      "rate": 1.89
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-I2FU",
+      "sku_id": "SKU-0AE5LI",
+      "confidence": 1.0,
+      "score": 378.0357,
+      "run_len": 73,
+      "on_hand": 8.0,
+      "rate": 5.18
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-I2FU",
+      "sku_id": "SKU-22G5FZ",
+      "confidence": 1.0,
+      "score": 10.88,
+      "run_len": 4,
+      "on_hand": 40.0,
+      "rate": 2.72
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-I2FU",
+      "sku_id": "SKU-6646PI",
+      "confidence": 1.0,
+      "score": 18.0,
+      "run_len": 7,
+      "on_hand": 25.0,
+      "rate": 2.57
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-I2FU",
+      "sku_id": "SKU-892FGV",
+      "confidence": 1.0,
+      "score": 14.6667,
+      "run_len": 36,
+      "on_hand": 12.0,
+      "rate": 0.41
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-I2FU",
+      "sku_id": "SKU-CQ72GK",
+      "confidence": 1.0,
+      "score": 14.44,
+      "run_len": 19,
+      "on_hand": 7.0,
+      "rate": 0.76
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-II7N",
+      "sku_id": "SKU-07O8O8",
+      "confidence": 1.0,
+      "score": 21.2143,
+      "run_len": 18,
+      "on_hand": 15.0,
+      "rate": 1.18
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-II7N",
+      "sku_id": "SKU-7WRWD1",
+      "confidence": 1.0,
+      "score": 10.25,
+      "run_len": 6,
+      "on_hand": 38.0,
+      "rate": 1.71
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-II7N",
+      "sku_id": "SKU-ASWPS8",
+      "confidence": 1.0,
+      "score": 22.3929,
+      "run_len": 57,
+      "on_hand": 40.0,
+      "rate": 0.39
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-II7N",
+      "sku_id": "SKU-F370X0",
+      "confidence": 1.0,
+      "score": 10.7143,
+      "run_len": 10,
+      "on_hand": 20.0,
+      "rate": 1.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-II7N",
+      "sku_id": "SKU-G9637K",
+      "confidence": 1.0,
+      "score": 22.3929,
+      "run_len": 33,
+      "on_hand": 9.0,
+      "rate": 0.68
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-JM18",
+      "sku_id": "SKU-1WIEHG",
+      "confidence": 1.0,
+      "score": 26.5714,
+      "run_len": 24,
+      "on_hand": 39.0,
+      "rate": 1.11
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-JM18",
+      "sku_id": "SKU-4E8X9U",
+      "confidence": 1.0,
+      "score": 11.0714,
+      "run_len": 10,
+      "on_hand": 7.0,
+      "rate": 1.11
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-JM18",
+      "sku_id": "SKU-FC8RDF",
+      "confidence": 1.0,
+      "score": 23.0714,
+      "run_len": 38,
+      "on_hand": 8.0,
+      "rate": 0.61
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-JM18",
+      "sku_id": "SKU-NLFKVA",
+      "confidence": 1.0,
+      "score": 14.7857,
+      "run_len": 46,
+      "on_hand": 5.0,
+      "rate": 0.32
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-JM18",
+      "sku_id": "SKU-PAYC7O",
+      "confidence": 1.0,
+      "score": 11.0,
+      "run_len": 22,
+      "on_hand": 9.0,
+      "rate": 0.5
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-QN4Q",
+      "sku_id": "SKU-7WRWD1",
+      "confidence": 1.0,
+      "score": 23.25,
+      "run_len": 31,
+      "on_hand": 11.0,
+      "rate": 0.75
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-QN4Q",
+      "sku_id": "SKU-A8AYFJ",
+      "confidence": 1.0,
+      "score": 11.3333,
+      "run_len": 9,
+      "on_hand": 24.0,
+      "rate": 1.26
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-QN4Q",
+      "sku_id": "SKU-FYO95M",
+      "confidence": 1.0,
+      "score": 11.3846,
+      "run_len": 74,
+      "on_hand": 3.0,
+      "rate": 0.15
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-QN4Q",
+      "sku_id": "SKU-K3KVMV",
+      "confidence": 1.0,
+      "score": 10.0,
+      "run_len": 70,
+      "on_hand": 5.0,
+      "rate": 0.14
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-QN4Q",
+      "sku_id": "SKU-QYPB9I",
+      "confidence": 1.0,
+      "score": 12.7407,
+      "run_len": 8,
+      "on_hand": 36.0,
+      "rate": 1.59
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-R1W7",
+      "sku_id": "SKU-4RF1UX",
+      "confidence": 1.0,
+      "score": 44.5714,
+      "run_len": 24,
+      "on_hand": 16.0,
+      "rate": 1.86
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-R1W7",
+      "sku_id": "SKU-81NV5A",
+      "confidence": 1.0,
+      "score": 11.8148,
+      "run_len": 11,
+      "on_hand": 14.0,
+      "rate": 1.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-R1W7",
+      "sku_id": "SKU-A40VOS",
+      "confidence": 1.0,
+      "score": 13.2857,
+      "run_len": 12,
+      "on_hand": 15.0,
+      "rate": 1.11
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-R1W7",
+      "sku_id": "SKU-J062IF",
+      "confidence": 1.0,
+      "score": 14.52,
+      "run_len": 11,
+      "on_hand": 12.0,
+      "rate": 1.32
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-R1W7",
+      "sku_id": "SKU-S3W82Z",
+      "confidence": 1.0,
+      "score": 12.92,
+      "run_len": 19,
+      "on_hand": 7.0,
+      "rate": 0.68
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-RIU0",
+      "sku_id": "SKU-0KNNLT",
+      "confidence": 1.0,
+      "score": 14.25,
+      "run_len": 21,
+      "on_hand": 11.0,
+      "rate": 0.68
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-RIU0",
+      "sku_id": "SKU-1HZ4WW",
+      "confidence": 1.0,
+      "score": 16.5,
+      "run_len": 21,
+      "on_hand": 5.0,
+      "rate": 0.79
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-RIU0",
+      "sku_id": "SKU-3XV8MH",
+      "confidence": 1.0,
+      "score": 12.4286,
+      "run_len": 12,
+      "on_hand": 24.0,
+      "rate": 1.04
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-RIU0",
+      "sku_id": "SKU-4VNR30",
+      "confidence": 1.0,
+      "score": 30.8,
+      "run_len": 55,
+      "on_hand": 4.0,
+      "rate": 0.56
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-RIU0",
+      "sku_id": "SKU-93XJNF",
+      "confidence": 1.0,
+      "score": 12.3333,
+      "run_len": 74,
+      "on_hand": 8.0,
+      "rate": 0.17
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-S0GJ",
+      "sku_id": "SKU-0FRU7T",
+      "confidence": 1.0,
+      "score": 11.25,
+      "run_len": 6,
+      "on_hand": 20.0,
+      "rate": 1.88
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-S0GJ",
+      "sku_id": "SKU-43U424",
+      "confidence": 1.0,
+      "score": 18.5714,
+      "run_len": 13,
+      "on_hand": 19.0,
+      "rate": 1.43
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-S0GJ",
+      "sku_id": "SKU-8JNJV9",
+      "confidence": 1.0,
+      "score": 12.2857,
+      "run_len": 4,
+      "on_hand": 57.0,
+      "rate": 3.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-S0GJ",
+      "sku_id": "SKU-F5IJ4P",
+      "confidence": 1.0,
+      "score": 16.7857,
+      "run_len": 47,
+      "on_hand": 6.0,
+      "rate": 0.36
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-S0GJ",
+      "sku_id": "SKU-HQOEIS",
+      "confidence": 1.0,
+      "score": 11.4286,
+      "run_len": 32,
+      "on_hand": 12.0,
+      "rate": 0.36
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-TM3Z",
+      "sku_id": "SKU-0AE5LI",
+      "confidence": 1.0,
+      "score": 471.8929,
+      "run_len": 73,
+      "on_hand": 28.0,
+      "rate": 6.46
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-TM3Z",
+      "sku_id": "SKU-1HZ4WW",
+      "confidence": 1.0,
+      "score": 12.8571,
+      "run_len": 10,
+      "on_hand": 29.0,
+      "rate": 1.29
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-TM3Z",
+      "sku_id": "SKU-1IEKES",
+      "confidence": 1.0,
+      "score": 10.0,
+      "run_len": 4,
+      "on_hand": 24.0,
+      "rate": 2.5
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-TM3Z",
+      "sku_id": "SKU-2L9GLT",
+      "confidence": 1.0,
+      "score": 29.0714,
+      "run_len": 11,
+      "on_hand": 18.0,
+      "rate": 2.64
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-TM3Z",
+      "sku_id": "SKU-2UUTE2",
+      "confidence": 1.0,
+      "score": 37.6071,
+      "run_len": 9,
+      "on_hand": 45.0,
+      "rate": 4.18
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-YMG4",
+      "sku_id": "SKU-5F2O2L",
+      "confidence": 1.0,
+      "score": 25.0,
+      "run_len": 10,
+      "on_hand": 12.0,
+      "rate": 2.5
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-YMG4",
+      "sku_id": "SKU-HPF4WJ",
+      "confidence": 1.0,
+      "score": 13.5714,
+      "run_len": 5,
+      "on_hand": 30.0,
+      "rate": 2.71
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-YMG4",
+      "sku_id": "SKU-MQ3UYP",
+      "confidence": 1.0,
+      "score": 10.7143,
+      "run_len": 10,
+      "on_hand": 47.0,
+      "rate": 1.07
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-YMG4",
+      "sku_id": "SKU-T7HO92",
+      "confidence": 1.0,
+      "score": 10.2857,
+      "run_len": 4,
+      "on_hand": 41.0,
+      "rate": 2.57
+    },
+    {
+      "date": "2026-09-03",
+      "store_id": "STR-YMG4",
+      "sku_id": "SKU-Z3FS27",
+      "confidence": 1.0,
+      "score": 10.5,
+      "run_len": 7,
+      "on_hand": 26.0,
+      "rate": 1.5
+    }
+  ]
+}
